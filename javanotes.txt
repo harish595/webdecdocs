@@ -1,0 +1,62 @@
+JAVA
+====
+- java is an object-oriented programming language.
+- Java is a platform independent.
+- java high-level language
+- java is a robust programming language.
+- Java is a most secured programming language.
+- write once run anywhere.
+
+Note :- Java is platform independent but JDK is platform dependent.
+
+java technically divided into 3 parts 
+1. j2se -> java 2 standard edition => core fundamentals of java(core java)
+2. j2ee -> java 2 enterprise edition => advance java
+3. j2me -> java 2 micro edition
+
+- james gosling -> 1995 by sun  microsystem
+
+1991 -> proposed year
+1995 -> actual release
+
+- first name of java is Oak technologies
+
+structure of java class
+-----------------------
+
+syntax:-   class Demo
+	   {
+		//members of a class
+		1.variables
+		2.methods
+		3.inner class
+		4.initializers blocks
+
+		printing statement// error
+	   }
+
+note:- class cannot print anything without a main method.
+     - in every class , the execution starts from main method.
+
+=> class Demo
+   {
+	public static void main(String[] args)
+	{
+	   // statements
+	   System.out.println("Hello Good eveing");
+	}
+   }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
